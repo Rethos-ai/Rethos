@@ -18,7 +18,7 @@
 <p>
   <a href="https://rethos.net"><img src="assets/header/badge-website.svg" alt="WEBSITE" /></a>&nbsp;
   <a href="#-看看-rethos-怎么工作"><img src="assets/header/badge-demo.svg" alt="DEMO" /></a>&nbsp;
-  <a href="#-五大核心模块"><img src="assets/header/badge-modules.svg" alt="MODULES" /></a>&nbsp;
+  <a href="#-核心模块"><img src="assets/header/badge-modules.svg" alt="MODULES" /></a>&nbsp;
   <a href="#-联系我们"><img src="assets/header/badge-contact.svg" alt="CONTACT" /></a>
 </p>
 
@@ -30,60 +30,58 @@ https://github.com/user-attachments/assets/c26bb94e-f9cc-488c-8871-d532f1b406f5
 
 <br />
 
-**Rethos** 是面向科研全流程的 **AI 多智能体协作平台** 🌱 我们把真实科研专家的知识、经验和方法，变成随时可以调用的 Agent 与 Skill。你只要说出想做什么，剩下的交给一支为你组好的 AI 科研团队。
+**Rethos** 是面向科研全流程的 **AI 多智能体协作平台** 🌱 我们把真实科研专家的知识、经验与方法论，转化为可以调用的智能体与 Skill。你只要描述科研需求，就能自动组建专属的 AI 科研团队，一起完成各类复杂的科研任务。
 
 > 💜 **让全球科研工作者的知识、经验与方法论，成为每个人都可以随时调用的智能。**
 
 <br />
 
-## 🧩 五大核心模块
+## 🧩 核心模块
 
 <table>
   <tr>
-    <th width="27%" align="left">模块</th>
-    <th width="27%" align="left">核心价值</th>
-    <th align="left">它能做什么</th>
+    <td width="30%">🧠 <b>Agent Router</b><br /><sub>智能路由引擎</sub></td>
+    <td>自研轻量级路由模型，自动理解科研需求、拆解复杂任务，再匹配并动态编排合适的专家智能体与 Skill。</td>
   </tr>
   <tr>
-    <td>🧠 <b>Agent Router</b><br /><sub>科研版 OpenRouter</sub></td>
-    <td><b>知道什么任务该交给谁</b></td>
-    <td>自研轻量级路由模型，听懂需求、拆解任务，再为每一步匹配合适的 Agent 与 Skill，让它们分工协作。</td>
+    <td width="30%">👩‍🔬 <b>Expert Intelligence</b><br /><sub>专家经验数字化</sub></td>
+    <td>把<b>数百位科研专家</b>的专业知识、研究方法、决策经验与实践技巧，凝练成可复用、可执行的专家智能体与科研 Skill。</td>
   </tr>
   <tr>
-    <td>🏗️ <b>Research Infra</b><br /><sub>科研智能体基础设施</sub></td>
-    <td><b>提供科研数据与执行能力</b></td>
-    <td>📚 论文库与文献检索<br />🔍 证据溯源：核验引用、定位原文，让结论有据可查<br />🧪 科研沙箱：写代码、跑实验、出图表</td>
+    <td width="30%">🤝 <b>Multi-Agent System</b><br /><sub>多智能体协作</sub></td>
+    <td>自研多智能体协作框架与 Agent Harness，让跨领域的专家智能体分工、协同执行，再把结果整合到一起。</td>
   </tr>
   <tr>
-    <td>⭐ <b>Skill Marketplace</b><br /><sub>科研版大众点评</sub></td>
-    <td><b>知道哪些科研技能真正好用</b></td>
-    <td>发现、体验、评价、调用都在一处，帮你找到适合自己的方法与专家 Agent。</td>
+    <td width="30%">🏗️ <b>Research Infra</b><br /><sub>科研基础设施</sub></td>
+    <td>📚 <b>论文与工具</b>：学术论文库、文献检索和各类专业科研工具，统一调用<br />🔍 <b>Evidence Engine</b>：引用核验、原文定位、观点交叉验证与证据冲突检测，让重要结论有据可查<br />🧪 <b>Research Sandbox</b>：在隔离环境里写代码、处理数据、复现实验、出图表和报告，真正动手验证假设</td>
   </tr>
   <tr>
-    <td>👩‍🔬 <b>Skill Factory</b><br /><sub>科研专家智能体生产平台</sub></td>
-    <td><b>把科研经验变成可执行的能力</b></td>
-    <td>将专家的专业知识、研究方法和实践技巧，凝练成可复用的 Agent 与科研 Skill。</td>
+    <td width="30%">⭐ <b>Skill Marketplace</b><br /><sub>科研技能广场</sub></td>
+    <td>科研 Skill 领域的「大众点评」：发现、体验、评价、调用都在一处，帮你找到适合自己的科研方法与专家智能体。</td>
   </tr>
   <tr>
-    <td>🔬 <b>Workflow Hub</b><br /><sub>科研工作流版 GitHub</sub></td>
-    <td><b>让科研方法可以共享、复用与迭代</b></td>
-    <td>文献调研 → 创新构思 → 实验设计 → 代码开发 → 数据分析 → 论文审阅 → 审稿回复，整条流程都能沉淀下来。</td>
+    <td width="30%">🔬 <b>Research Workflows</b><br /><sub>全流程科研工作流</sub></td>
+    <td>文献调研 → 创新构思 → 实验设计 → 代码开发 → 数据分析 → 论文审阅 → 审稿回复与返修</td>
+  </tr>
+  <tr>
+    <td width="30%">🌱 <b>Research Skills RSI</b><br /><sub>科研技能自我进化</sub></td>
+    <td>每次任务的结果都会被评估和记录，再用来改进 Skill 与专家智能体，越用越强。</td>
   </tr>
 </table>
 
-五个模块连在一起，就是一个会自己成长的循环 🌀
+这些模块连在一起，就是一个会自己成长的循环 🌀
 
-<img src="assets/highlights/flywheel.png" alt="增长循环：专家贡献经验，平台生产 Skill，用户调用与评价，Router 优化调度，好 Skill 被更多人用，更多专家加入" width="100%" />
+<img src="assets/highlights/flywheel.png" alt="增长循环：专家贡献经验，凝练成 Agent 与 Skill，用户调用与评价，Router 优化调度，Skill 自我进化，更多专家加入" width="100%" />
 
 <br />
 
-## 🧠 Agent Router：越用越强
+## 🌱 Router 与 Skill，越用越强
 
 <img src="assets/highlights/router-loop.png" alt="Agent Router 的递归自我改进循环：匹配、执行、交付、评估，再改进 Router 和每个 Agent" width="100%" />
 
 - 🎯 **每一步都重新匹配**：不固定一支团队，而是为每一步挑选最合适的 Agent、执行引擎和模型。
 - 📝 **每一轮都留下评估**：结果会被评估和记录，成为下一次匹配的依据。
-- 🌱 **两个方向一起变好**：Router 更懂该交给谁，Agent 也在真实任务里不断进步。
+- 🌱 **两个方向一起变好**：Router 更懂该交给谁，Agent 和科研 Skill 也在真实任务里不断进步（Research Skills RSI）。
 
 <br />
 
