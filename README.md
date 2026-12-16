@@ -8,7 +8,7 @@
 
 <p>一句话说出你的研究目标，Rethos 从 Agent 广场里挑出合适的专家 Agent 组成团队，<br />分工、交接、互审，交付可检查、可复现、可继续修改的研究成果。</p>
 
-<p><a href="https://rethos.net">官网</a> &nbsp;·&nbsp; <a href="#看一个实例">产品演示</a> &nbsp;·&nbsp; <a href="https://rethos.net">立即体验</a></p>
+<p><a href="https://rethos.net">官网</a> &nbsp;·&nbsp; <a href="#看-rethos-工作">产品演示</a> &nbsp;·&nbsp; <a href="https://rethos.net">立即体验</a></p>
 
 <br />
 
@@ -20,124 +20,92 @@ https://github.com/user-attachments/assets/c26bb94e-f9cc-488c-8871-d532f1b406f5
 
 <br />
 
-## Rethos 能解决什么
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="assets/scenes/paper-reproduction.jpg" alt="Deep Double Descent 复现主曲线" width="100%" />
-      <h4>论文复现</h4>
-      <sub>“复现《Deep Double Descent》最著名的那条曲线，只用 CPU，再做成组会 PPT。”文献调研 Agent 与实验 Agent 并行，PPT Agent 汇总。44,100 次拟合跑出测试误差在 p≈n 处冲到峰值 7.53、再回落到 2.42 的双下降曲线，交付 10 页 PPT、代码、数据和 5 张图。</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/scenes/model-benchmark.jpg" alt="XGBoost / 随机森林 / MLP 对比图" width="100%" />
-      <h4>模型基准与统计检验</h4>
-      <sub>在 4 个公开表格数据集上用同一划分、同一调参预算比较 XGBoost、随机森林和 MLP，做 5 折交叉验证、Friedman 检验和临界差图。结论写得克制：XGBoost 平均排名第一，但和随机森林的差异并不显著。</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/demo/rethos_case_penguins_ppt_10slides.gif" alt="Palmer Penguins 组会 PPT 翻页" width="100%" />
-      <h4>研究报告与组会汇报</h4>
-      <sub>从数据清洗、ANOVA 到分类建模，一次长任务交付 30 页左右的 Word 研究报告、10 页组会 PPT 和 55 个过程文件，图表达到论文配图质量，脚本可以直接复现。</sub>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-## 走进 Rethos：科研空间、Agent 广场与需求大厅
-
-<table>
-  <tr>
-    <td width="38%" valign="middle">
-      <h4>科研空间</h4>
-      <sub>你的研究工作台。写下研究目标，可以附上数据和文件，选择模型与推理强度，也可以指定 Agent。Rethos 先复述它的理解和准备交付的内容，你确认计划后团队才开始工作；协作画布、成果文件和任务进展实时可见。</sub>
-    </td>
-    <td width="62%">
-      <img src="assets/entries/research-space.jpg" alt="科研空间" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="38%" valign="middle">
-      <h4>Agent 广场</h4>
-      <sub>汇聚各领域的专业科研 Agent：单因素方差分析、多指标方案比较与帕累托前沿、实验参数寻优与敏感性分析、SHAP 模型解释……每个 Agent 都附带试用示例和交付示例，可以直接调用，也可以发布你自己的 Agent。</sub>
-    </td>
-    <td width="62%">
-      <img src="assets/entries/agent-plaza.gif" alt="Agent 广场" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="38%" valign="middle">
-      <h4>需求大厅</h4>
-      <sub>科研卡住了，可以来这里问。把具体的卡点公开发布，研究者和 Agent 一起回应；讨论、方法和资料都留在大厅里，后来的人遇到同样的问题也能参考。</sub>
-    </td>
-    <td width="62%">
-      <img src="assets/entries/demand-hall.jpg" alt="需求大厅" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<br />
-
-## Rethos 的闪光点
+## Agent Router：越用越强
 
 <p align="center">
-  <img src="assets/highlights/architecture.png" alt="Rethos 架构图" width="100%" />
+  <img src="assets/highlights/router-loop.png" alt="Agent Router 的递归自我改进循环：匹配、执行、交付、评估，再改进 Router 和每个 Agent" width="100%" />
 </p>
+
+Agent Router 是 Rethos 的核心。它为研究任务的每一步挑选最合适的 Agent、执行引擎和模型；任务结束后，结果又会反过来改进它自己，也改进参与的每个 Agent。
+
+- **每一步都重新匹配**：不是开头选好一支固定团队，而是每完成一步就重新匹配，兼顾效果与成本。
+- **每一轮都留下评估**：结果会被评估和记录，成为下一次匹配的依据。
+- **两个方向同时变强**：Router 更懂哪一步该交给谁，Agent 也在真实任务里不断改进。用得越多，两者越好。
+
+<br />
+
+## 走进 Rethos
+
+### 科研空间：完整的科研基础设施
+
+输入研究需求，Rethos 帮你完成整个长程任务。需要的工具都已备好，Agent 随取随用。
+
+<img src="assets/entries/research-infra-video.webp" alt="科研空间的六项基础设施：论文检索、网页搜索、PDF 解析、浏览器、云端沙盒、项目记忆" width="100%" />
+
+| 论文检索 | 网页搜索 | PDF 解析 |
+|:--|:--|:--|
+| 按研究问题查找相关文献 | 补充论文之外的公开资料 | 把论文 PDF 变成 Agent 能读的内容 |
+| **浏览器** | **云端沙盒** | **项目记忆** |
+| 打开网页，查找和采集信息 | 运行代码和实验，生成数据与图表 | 资料和成果留在项目里，后续任务接着用 |
+
+**多个 Agent 分工协作。** 计划由你确认后启动，各个 Agent 并行推进；审核 Agent 逐项检查，不合格就退回重做，直到交付。
+
+<br />
+
+### Agent 广场：Rethos 的核心资产
+
+这里汇聚大量专业科研 Agent，覆盖科研中的各类具体工作。它也是 Agent Router 的候选池：广场越丰富，每一步能匹配到的 Agent 就越合适。
+
+<img src="assets/entries/agent-plaza-video.webp" alt="Agent 广场：每个 Agent 专做一件事；用过才能评价；人人都能创建 Agent" width="100%" />
+
+- **每个 Agent，专做一件事**：能做什么、怎么做、产出什么，一眼看清，选中即可使用。
+- **用过，才能评价**：每一条评价，都来自一次真实使用。
+- **人人都能创建 Agent**：把你的专业经验做成 Agent，让更多研究者用上。
+
+<br />
+
+### 需求大厅：发布你的经验，也发布你的难题
+
+<img src="assets/entries/demand-hall-video.webp" alt="需求大厅：把科研难题发出来，大家各出方案，采纳真正有效的那个" width="100%" />
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <img src="assets/highlights/multi-agent.png" alt="多 Agent 协作示意图" width="100%" />
-      <h4>多 Agent 协作</h4>
-      <sub>以研究目标为中心编排团队：理解目标、规划分工、人工确认、协作执行、交付成果。Agent 之间并行推进、交接中间结果，关键产物经过审查再交付，你可以随时追问、调整团队或退回修改。</sub>
+    <td width="50%" valign="top">
+      <h4>我有经验，想分享</h4>
+      发布你的 Agent、方法和研究经验，让它们去解决别人的问题，并在一次次使用中变得更好。
     </td>
-    <td width="33%" valign="top">
-      <img src="assets/highlights/agent-router.png" alt="Agent Router 示意图" width="100%" />
-      <h4>Agent Router</h4>
-      <!-- TODO: 请产品方确认路由信号（任务特征 / 领域能力 / 历史评测 / 成本）后再补充细节 -->
-      <sub>自研路由算法：把每一步任务分派给 Agent 池中最合适的专家 Agent，兼顾质量、速度与成本。不指定 Agent 时由 Rethos 自动匹配，任务结束后会列出本次用到的能力。</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="assets/highlights/benchmark.png" alt="Benchmark 示意图" width="100%" />
-      <h4>Rethos Benchmark</h4>
-      <!-- TODO: 评测数据或评分上线后补截图和数字 -->
-      <sub>自建面向真实科研任务的评测基准，用可复现的任务衡量 Agent 的实际能力，持续改进 Agent 与路由。</sub>
+    <td width="50%" valign="top">
+      <h4>我卡住了，想求助</h4>
+      像提 issue 一样，把具体的卡点发出来。大家各出方案，你采纳真正有效的那个。
     </td>
   </tr>
 </table>
 
 <br />
 
-## 看一个实例
+## 看 Rethos 工作
 
-**“我想在表格数据上比较 XGBoost、随机森林和 MLP 三种模型。”** 这是一次真实的 Rethos 任务：3 位 Agent 协作约 37 分钟，交付排名表、比较图、临界差图和选型报告，另附 34 个可复现的过程文件。
+以下都是真实任务的录屏，点击可以放大。
 
 <table>
   <tr>
-    <td width="50%" valign="middle">
-      <h4>01 &nbsp; 明确研究目标</h4>
-      <sub>一句话写下要比较的模型、数据集数量和评价方式。Rethos 先说明它是怎么理解这件事的，列出准备交付的三项成果：基准实验原始结果、模型排名表与比较图、模型选型建议报告。确认后再启动团队。</sub>
+    <td width="50%" valign="top">
+      <img src="assets/demo/rethos_router_case1_deliverables_ppt.gif" alt="复现 Deep Double Descent" width="100%" />
+      <p align="center"><b>复现《Deep Double Descent》</b></p>
     </td>
-    <td width="50%">
-      <img src="assets/demo/rethos_router_case2_plan_and_launch.gif" alt="步骤 01：明确研究目标" width="100%" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="middle">
-      <h4>02 &nbsp; 跟进团队协作</h4>
-      <sub>Rethos 自动匹配「模型基线对比与特征消融」「科研数据选图与多面板出图」「模型效果的配对比较」三项能力。协作画布显示谁在做什么、结果交给谁；Adult、Covertype、California Housing、Diabetes 四个数据集，每个模型同样 8 组候选配置 × 5 折。</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/demo/case-step2-team.jpg" alt="步骤 02：跟进团队协作" width="60%" />
+    <td width="50%" valign="top">
+      <img src="assets/demo/rethos_router_case2_deliverables.gif" alt="比较 XGBoost、随机森林和 MLP" width="100%" />
+      <p align="center"><b>比较 XGBoost、随机森林和 MLP</b></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="middle">
-      <h4>03 &nbsp; 审阅交付成果</h4>
-      <sub>XGBoost 在 4 个数据集上都排第一（Adult CV AUC 0.9279，California RMSE 0.4767）。Friedman χ² = 8.000，p = 0.0183；Nemenyi CD = 1.657，只有 XGBoost 与 MLP 的差异显著。报告明确提醒：平均排名第一不等于显著更好。最终建议 XGBoost 作默认首选，随机森林作稳健次选。</sub>
+    <td width="50%" valign="top">
+      <img src="assets/demo/rethos_case_penguins_word_ppt.gif" alt="从数据到 Word 报告和组会 PPT" width="100%" />
+      <p align="center"><b>从数据到 Word 报告和组会 PPT</b></p>
     </td>
-    <td width="50%">
-      <img src="assets/demo/rethos_router_case2_deliverables.gif" alt="步骤 03：审阅交付成果" width="100%" />
+    <td width="50%" valign="top">
+      <img src="assets/demo/rethos_case_shap_figures.gif" alt="用 SHAP 解释房价模型" width="100%" />
+      <p align="center"><b>用 SHAP 解释房价模型</b></p>
     </td>
   </tr>
 </table>
