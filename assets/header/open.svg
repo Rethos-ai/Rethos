@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="96" viewBox="0 0 300 96" role="img" aria-label="OPEN">
+<defs><linearGradient id="a" x1="0" x2="1"><stop stop-color="#7c6cf0"/><stop offset="1" stop-color="#4f8ff0"/></linearGradient></defs>
+<rect x="14" y="10" width="272" height="72" rx="36" fill="#7c6cf0" opacity=".22" transform="translate(0 6)"/>
+<rect x="14" y="10" width="272" height="72" rx="36" fill="url(#a)"/>
+<text x="150" y="56" text-anchor="middle" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" font-size="28" letter-spacing="4" fill="#fff">OPEN</text></svg>

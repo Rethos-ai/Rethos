@@ -1,130 +1,143 @@
 <div align="center">
 
-<img src="assets/logo/rethos-logo.png" alt="Rethos.ai" height="64" />
+<br />
 
-<h3>认识 Rethos</h3>
+<a href="https://rethos.net">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header/logo-dark.svg" />
+    <img src="assets/header/logo-light.svg" alt="Rethos.ai" height="110" />
+  </picture>
+</a>
 
-<p><b>面向科研的多 Agent 协作平台</b></p>
+<h3>一个入口，连接全球科研智慧，组建你的专属 AI 科研团队</h3>
 
-<p>一句话说出你的研究目标，Rethos 从 Agent 广场里挑出合适的专家 Agent 组成团队，<br />分工、交接、互审，交付可检查、可复现、可继续修改的研究成果。</p>
+<p>👉 &nbsp;<a href="https://rethos.net"><img src="assets/header/open.svg" alt="OPEN" height="72" align="middle" /></a></p>
 
-<p><a href="https://rethos.net">官网</a> &nbsp;·&nbsp; <a href="#看-rethos-工作">产品演示</a> &nbsp;·&nbsp; <a href="https://rethos.net">立即体验</a></p>
+<hr />
+
+<p>
+  <a href="https://rethos.net"><img src="assets/header/badge-website.svg" alt="WEBSITE" /></a>&nbsp;
+  <a href="#-看看-rethos-怎么工作"><img src="assets/header/badge-demo.svg" alt="DEMO" /></a>&nbsp;
+  <a href="#-五大核心模块"><img src="assets/header/badge-modules.svg" alt="MODULES" /></a>&nbsp;
+  <a href="#-联系我们"><img src="assets/header/badge-contact.svg" alt="CONTACT" /></a>
+</p>
 
 <br />
 
 https://github.com/user-attachments/assets/c26bb94e-f9cc-488c-8871-d532f1b406f5
 
-<sub>一个入口，连接千万科研专家智能体</sub>
-
 </div>
 
 <br />
 
-## Agent Router：越用越强
+**Rethos** 是面向科研全流程的 **AI 多智能体协作平台** 🌱 我们把真实科研专家的知识、经验和方法，变成随时可以调用的 Agent 与 Skill。你只要说出想做什么，剩下的交给一支为你组好的 AI 科研团队。
 
-<p align="center">
-  <img src="assets/highlights/router-loop.png" alt="Agent Router 的递归自我改进循环：匹配、执行、交付、评估，再改进 Router 和每个 Agent" width="100%" />
-</p>
-
-Agent Router 是 Rethos 的核心。它为研究任务的每一步挑选最合适的 Agent、执行引擎和模型；任务结束后，结果又会反过来改进它自己，也改进参与的每个 Agent。
-
-- **每一步都重新匹配**：不是开头选好一支固定团队，而是每完成一步就重新匹配，兼顾效果与成本。
-- **每一轮都留下评估**：结果会被评估和记录，成为下一次匹配的依据。
-- **两个方向同时变强**：Router 更懂哪一步该交给谁，Agent 也在真实任务里不断改进。用得越多，两者越好。
+> 💜 **让全球科研工作者的知识、经验与方法论，成为每个人都可以随时调用的智能。**
 
 <br />
 
-## 走进 Rethos
-
-### 科研空间：完整的科研基础设施
-
-输入研究需求，Rethos 帮你完成整个长程任务。需要的工具都已备好，Agent 随取随用。
-
-<img src="assets/entries/research-infra-video.webp" alt="科研空间的六项基础设施：论文检索、网页搜索、PDF 解析、浏览器、云端沙盒、项目记忆" width="100%" />
-
-| 论文检索 | 网页搜索 | PDF 解析 |
-|:--|:--|:--|
-| 按研究问题查找相关文献 | 补充论文之外的公开资料 | 把论文 PDF 变成 Agent 能读的内容 |
-| **浏览器** | **云端沙盒** | **项目记忆** |
-| 打开网页，查找和采集信息 | 运行代码和实验，生成数据与图表 | 资料和成果留在项目里，后续任务接着用 |
-
-**多个 Agent 分工协作。** 计划由你确认后启动，各个 Agent 并行推进；审核 Agent 逐项检查，不合格就退回重做，直到交付。
-
-<br />
-
-### Agent 广场：Rethos 的核心资产
-
-这里汇聚大量专业科研 Agent，覆盖科研中的各类具体工作。它也是 Agent Router 的候选池：广场越丰富，每一步能匹配到的 Agent 就越合适。
-
-<img src="assets/entries/agent-plaza-video.webp" alt="Agent 广场：每个 Agent 专做一件事；用过才能评价；人人都能创建 Agent" width="100%" />
-
-- **每个 Agent，专做一件事**：能做什么、怎么做、产出什么，一眼看清，选中即可使用。
-- **用过，才能评价**：每一条评价，都来自一次真实使用。
-- **人人都能创建 Agent**：把你的专业经验做成 Agent，让更多研究者用上。
-
-<br />
-
-### 需求大厅：发布你的经验，也发布你的难题
-
-<img src="assets/entries/demand-hall-video.webp" alt="需求大厅：把科研难题发出来，大家各出方案，采纳真正有效的那个" width="100%" />
+## 🧩 五大核心模块
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h4>我有经验，想分享</h4>
-      发布你的 Agent、方法和研究经验，让它们去解决别人的问题，并在一次次使用中变得更好。
-    </td>
-    <td width="50%" valign="top">
-      <h4>我卡住了，想求助</h4>
-      像提 issue 一样，把具体的卡点发出来。大家各出方案，你采纳真正有效的那个。
-    </td>
+    <th width="27%" align="left">模块</th>
+    <th width="27%" align="left">核心价值</th>
+    <th align="left">它能做什么</th>
+  </tr>
+  <tr>
+    <td>🧠 <b>Agent Router</b><br /><sub>科研版 OpenRouter</sub></td>
+    <td><b>知道什么任务该交给谁</b></td>
+    <td>自研轻量级路由模型，听懂需求、拆解任务，再为每一步匹配合适的 Agent 与 Skill，让它们分工协作。</td>
+  </tr>
+  <tr>
+    <td>🏗️ <b>Research Infra</b><br /><sub>科研智能体基础设施</sub></td>
+    <td><b>提供科研数据与执行能力</b></td>
+    <td>📚 论文库与文献检索<br />🔍 证据溯源：核验引用、定位原文，让结论有据可查<br />🧪 科研沙箱：写代码、跑实验、出图表</td>
+  </tr>
+  <tr>
+    <td>⭐ <b>Skill Marketplace</b><br /><sub>科研版大众点评</sub></td>
+    <td><b>知道哪些科研技能真正好用</b></td>
+    <td>发现、体验、评价、调用都在一处，帮你找到适合自己的方法与专家 Agent。</td>
+  </tr>
+  <tr>
+    <td>👩‍🔬 <b>Skill Factory</b><br /><sub>科研专家智能体生产平台</sub></td>
+    <td><b>把科研经验变成可执行的能力</b></td>
+    <td>将专家的专业知识、研究方法和实践技巧，凝练成可复用的 Agent 与科研 Skill。</td>
+  </tr>
+  <tr>
+    <td>🔬 <b>Workflow Hub</b><br /><sub>科研工作流版 GitHub</sub></td>
+    <td><b>让科研方法可以共享、复用与迭代</b></td>
+    <td>文献调研 → 创新构思 → 实验设计 → 代码开发 → 数据分析 → 论文审阅 → 审稿回复，整条流程都能沉淀下来。</td>
+  </tr>
+</table>
+
+五个模块连在一起，就是一个会自己成长的循环 🌀
+
+<img src="assets/highlights/flywheel.png" alt="增长循环：专家贡献经验，平台生产 Skill，用户调用与评价，Router 优化调度，好 Skill 被更多人用，更多专家加入" width="100%" />
+
+<br />
+
+## 🧠 Agent Router：越用越强
+
+<img src="assets/highlights/router-loop.png" alt="Agent Router 的递归自我改进循环：匹配、执行、交付、评估，再改进 Router 和每个 Agent" width="100%" />
+
+- 🎯 **每一步都重新匹配**：不固定一支团队，而是为每一步挑选最合适的 Agent、执行引擎和模型。
+- 📝 **每一轮都留下评估**：结果会被评估和记录，成为下一次匹配的依据。
+- 🌱 **两个方向一起变好**：Router 更懂该交给谁，Agent 也在真实任务里不断进步。
+
+<br />
+
+## 🚪 走进 Rethos
+
+### 🧑‍💻 科研空间：说出想法，团队就位
+
+从文献调研到审稿回复，一个空间全部搞定。工具都备好了，Agent 随取随用。
+
+<img src="assets/entries/research-space.png" alt="科研空间：覆盖科研全流程，多个 Agent 在协作画布上分工，并配有论文检索、网页、PDF 解析、沙箱、证据溯源和项目记忆" width="100%" />
+
+<br />
+
+### 🛍️ Agent 广场：找到真正好用的科研专家
+
+每个 Agent 专做一件事。这里也是 Agent Router 的候选池：广场越丰富，你的团队就越强。
+
+<img src="assets/entries/agent-plaza.png" alt="Agent 广场：按领域浏览专家 Agent，发现、体验、评价、调用" width="100%" />
+
+<br />
+
+### 💬 需求大厅：分享经验，也说出难题
+
+有好方法，就发布成 Agent；研究卡住了，就像提 issue 一样发出来，大家一起想办法。
+
+<img src="assets/entries/demand-hall.png" alt="需求大厅：把经验发布成 Agent，或者把难题发出来，采纳有效的方案" width="100%" />
+
+<br />
+
+## 🎬 看看 Rethos 怎么工作
+
+<table>
+  <tr>
+    <td width="33%" align="center"><img src="assets/showcase/1-ask.webp" alt="说出需求" width="100%" /><br /><b>💬 说出需求</b></td>
+    <td width="33%" align="center"><img src="assets/showcase/2-team.webp" alt="组建团队" width="100%" /><br /><b>🤝 组建团队</b></td>
+    <td width="33%" align="center"><img src="assets/showcase/3-canvas.webp" alt="协作画布" width="100%" /><br /><b>🗺️ 协作画布</b></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center"><img src="assets/showcase/4-figures.webp" alt="科研图表" width="100%" /><br /><b>📊 科研图表</b></td>
+    <td width="33%" align="center"><img src="assets/showcase/5-slides.webp" alt="汇报 PPT" width="100%" /><br /><b>🖥️ 汇报 PPT</b></td>
+    <td width="33%" align="center"><img src="assets/showcase/6-report.webp" alt="研究报告" width="100%" /><br /><b>📝 研究报告</b></td>
   </tr>
 </table>
 
 <br />
 
-## 看 Rethos 工作
+## 💌 联系我们
 
-以下都是真实任务的录屏，点击可以放大。
+<!-- TODO: 社群二维码准备好后放在这里，例如 <img src="assets/contact/community-qrcode.png" width="110" /> -->
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/demo/rethos_router_case1_deliverables_ppt.gif" alt="复现 Deep Double Descent" width="100%" />
-      <p align="center"><b>复现《Deep Double Descent》</b></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/demo/rethos_router_case2_deliverables.gif" alt="比较 XGBoost、随机森林和 MLP" width="100%" />
-      <p align="center"><b>比较 XGBoost、随机森林和 MLP</b></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/demo/rethos_case_penguins_word_ppt.gif" alt="从数据到 Word 报告和组会 PPT" width="100%" />
-      <p align="center"><b>从数据到 Word 报告和组会 PPT</b></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/demo/rethos_case_shap_figures.gif" alt="用 SHAP 解释房价模型" width="100%" />
-      <p align="center"><b>用 SHAP 解释房价模型</b></p>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-<br />
+🌐 [rethos.net](https://rethos.net) &nbsp;·&nbsp; 📮 [researcher@rethos.net](mailto:researcher@rethos.net)
 
-## 了解更多与体验 Rethos
+**来 Rethos，组建你的 AI 科研团队吧 ✨**
 
-<table>
-  <tr>
-    <td width="75%" valign="middle">
-      <p><b>官网</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a href="https://rethos.net">rethos.net ↗</a></p>
-      <p><b>运营联系</b> &nbsp; XXXX（邮箱 / 微信号待填）</p>
-    </td>
-    <td width="25%" align="center" valign="middle">
-      <!-- TODO: 换成真实社群二维码 -->
-      <img src="assets/contact/community-qrcode.png" alt="社群二维码" width="110" />
-      <br />
-      <sub>社群二维码</sub>
-    </td>
-  </tr>
-</table>
+</div>
