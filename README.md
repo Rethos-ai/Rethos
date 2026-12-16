@@ -12,10 +12,7 @@
 
 <br />
 
-<!-- TODO: 宣传片上传 GitHub 后，用 user-attachments 链接替换本行和下面的 <a>…</a>；链接单独占一行，上下各留一个空行 -->
-<a href="https://rethos.net">
-  <img src="assets/hero/home-tour.gif" alt="Rethos 官网一览" width="880" />
-</a>
+https://github.com/user-attachments/assets/c26bb94e-f9cc-488c-8871-d532f1b406f5
 
 <sub>一个入口，连接千万科研专家智能体</sub>
 
