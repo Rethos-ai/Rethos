@@ -5,7 +5,7 @@
 <a href="https://rethos.net">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header/logo-dark.svg" />
-    <img src="assets/header/logo-light.svg" alt="Rethos.ai" height="110" />
+    <img src="assets/header/logo-light.svg" alt="Rethos.ai" width="320" />
   </picture>
 </a>
 
